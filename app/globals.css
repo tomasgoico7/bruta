@@ -1,0 +1,100 @@
+@import url("https://fonts.googleapis.com/css2?family=Anton&family=Bitter:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap");
+@import "tailwindcss";
+
+:root {
+  --carbon:  #F7EFDF;
+  --smoke:   #FFFDF8;
+  --ash:     #E8DBC4;
+  --muted:   #7C6E5C;
+  --cream:   #181410;
+  --cream-dim: #574B3C;
+  --brasa:   #E4181B;
+  --brasa-hover: #C2120F;
+  --gold:    #B5740A;
+  --yellow:  #FFC02E;
+  --ink:     #181410;
+  --on-accent: #FFF7EC;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+}
+
+section[id],
+footer[id] {
+  scroll-margin-top: 80px;
+}
+
+body {
+  background-color: var(--carbon);
+  color: var(--cream);
+  font-family: "Bitter", serif;
+  font-weight: 400;
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: "Anton", sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.005em;
+}
+
+::selection {
+  background: var(--brasa);
+  color: var(--on-accent);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--carbon);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--ash);
+  border-radius: 4px;
+}
+
+.eyebrow {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--brasa);
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.eyebrow-line {
+  display: inline-block;
+  height: 2px;
+  width: 1.6rem;
+  background-color: var(--brasa);
+  flex-shrink: 0;
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+@keyframes spin-slow {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

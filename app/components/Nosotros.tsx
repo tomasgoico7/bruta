@@ -99,7 +99,7 @@ export function Nosotros() {
               }}
             >
               Carne fresca,<br />
-              sin <span style={{ color: "var(--brasa)" }}>vueltas</span>
+              sin <span style={{ color: "var(--brasa)", fontStyle: "italic" }}>vueltas</span>
             </h2>
           </FadeIn>
 

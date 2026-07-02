@@ -63,7 +63,7 @@ export function Hero() {
             }}
           >
             Smash burgers
-            <br />a la <span style={{ color: "var(--brasa)" }}>parrilla</span>
+            <br />a la <span style={{ color: "var(--brasa)", fontStyle: "italic" }}>parrilla</span>
           </motion.h1>
 
           <motion.p
@@ -211,7 +211,7 @@ function Badge() {
         <defs>
           <path id="badge-ring" d="M50,50 m-37,0 a37,37 0 1,1 74,0 a37,37 0 1,1 -74,0" fill="none" />
         </defs>
-        <text fill="var(--ink)" style={{ fontFamily: '"Anton", sans-serif', fontSize: 10.5, letterSpacing: 2.4 }}>
+        <text fill="var(--ink)" style={{ fontFamily: '"Bodoni Moda", serif', fontSize: 10.5, letterSpacing: 2.4 }}>
           <textPath href="#badge-ring" startOffset="0">
             BRUTA · SMASH · EST. 2019 · BRUTA · SMASH · EST. 2019 ·
           </textPath>

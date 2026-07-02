@@ -35,7 +35,7 @@ export function Logo({
       <span style={{ display: "flex", flexDirection: "column", gap: "0.16rem" }}>
         <span
           style={{
-            fontFamily: '"Anton", sans-serif',
+            fontFamily: '"Bodoni Moda", serif',
             fontWeight: 900,
             fontSize: `${1.3 * size}rem`,
             letterSpacing: "-0.01em",
@@ -47,7 +47,7 @@ export function Logo({
         {showTagline && (
           <span
             style={{
-              fontFamily: '"Bitter", serif',
+              fontFamily: '"Newsreader", serif',
               fontSize: `${0.5 * size}rem`,
               letterSpacing: "0.32em",
               textTransform: "uppercase",

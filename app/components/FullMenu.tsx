@@ -64,14 +64,14 @@ export function FullMenu() {
           </div>
           <h1
             style={{
-              fontFamily: '"Anton", sans-serif',
+              fontFamily: '"Bodoni Moda", serif',
               fontSize: "clamp(2.4rem, 6vw, 4rem)",
               fontWeight: 700,
               lineHeight: 1,
               color: "var(--cream)",
             }}
           >
-            Nuestro <span style={{ color: "var(--brasa)" }}>menú</span>
+            Nuestro <span style={{ color: "var(--brasa)", fontStyle: "italic" }}>menú</span>
           </h1>
           <p
             style={{
@@ -141,7 +141,7 @@ function CategoryBar({
                 color: on ? "var(--on-accent)" : "var(--cream-dim)",
                 border: `1px solid ${on ? "var(--brasa)" : "var(--ash)"}`,
                 padding: "0.45rem 1.1rem",
-                fontFamily: '"Bitter", serif',
+                fontFamily: '"Newsreader", serif',
                 fontSize: "0.72rem",
                 fontWeight: 600,
                 letterSpacing: "0.06em",
@@ -175,7 +175,7 @@ function CategorySection({ category }: { category: MenuCategory }) {
           </span>
           <h2
             style={{
-              fontFamily: '"Anton", sans-serif',
+              fontFamily: '"Bodoni Moda", serif',
               fontSize: "clamp(1.6rem, 3.5vw, 2.2rem)",
               fontWeight: 700,
               color: "var(--cream)",
@@ -289,7 +289,7 @@ function DishRow({ dish, index }: { dish: Dish; index: number }) {
         >
           <h4
             style={{
-              fontFamily: '"Anton", sans-serif',
+              fontFamily: '"Bodoni Moda", serif',
               fontSize: "1.08rem",
               fontWeight: 700,
               color: "var(--cream)",
@@ -326,7 +326,7 @@ function DishRow({ dish, index }: { dish: Dish; index: number }) {
           />
           <span
             style={{
-              fontFamily: '"Anton", sans-serif',
+              fontFamily: '"Bodoni Moda", serif',
               fontSize: "1.1rem",
               color: "var(--brasa)",
               whiteSpace: "nowrap",
